@@ -7,3 +7,4 @@ Welcome to the d-and-dbs wiki!
 * Within the container, execute:
   * `cd ~/hello-world && ./run.sh`
 * Display is now available on main host at `localhost:5000`
+* Exit docker container to kill container and stop webapp
