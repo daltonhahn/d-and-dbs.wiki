@@ -8,5 +8,19 @@
 
 ***
 ***
-### Installed Items
+### Install
+* `docker run --name danddbs -it ubuntu:latest`
+* `apt-get update`
+* `apt-get install vim python3 wget curl python3-distutils python3-apt git`
+* `curl -fsSL https://deb.nodesource.com/setup_15.x | bash -`
+* `apt-get install nodejs`
+* `wget https://bootstrap.pypa.io/get-pip.py`
+* `python3 get-pip.py`
+* `rm get-pip.py`
+* `pip install flask python-dotenv`
+* `npm install -g create-react-app`
+* `npm install -g yarn`
+* `create-react-app hello-world`
+
+
 
