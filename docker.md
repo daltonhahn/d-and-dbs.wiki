@@ -18,7 +18,7 @@
 * `python3 get-pip.py`
 * `rm get-pip.py`
 * `pip install flask python-dotenv`
-* < DELETE CANDIDATE > `npm install -g create-react-app`
+* `npm install -g create-react-app`
 * `npm install -g yarn`
 * < DELETE CANDIDATE > `create-react-app hello-world`
 
