@@ -21,7 +21,7 @@
 * `npm install -g create-react-app`
 * `npm install -g yarn`
 * `cd ~ && git clone https://github.com/daltonhahn/d-and-dbs.git`
-* `rm package-lock.json`
+* `cd d-and-dbs/webapp && rm package-lock.json`
 * `npm install`
 * < DELETE CANDIDATE > `create-react-app hello-world`
 
