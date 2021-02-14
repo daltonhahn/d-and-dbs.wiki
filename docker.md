@@ -18,12 +18,9 @@
 * `python3 get-pip.py`
 * `rm get-pip.py`
 * `pip install flask python-dotenv`
-* `npm install -g create-react-app`
 * `npm install -g yarn`
 * `cd ~ && git clone https://github.com/daltonhahn/d-and-dbs.git`
 * `cd d-and-dbs/webapp && rm package-lock.json`
 * `npm install`
-* < DELETE CANDIDATE > `create-react-app hello-world`
-
 
 
