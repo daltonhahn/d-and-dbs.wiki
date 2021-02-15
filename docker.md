@@ -20,6 +20,7 @@
 * `pip install flask python-dotenv`
 * `npm install -g yarn`
 * `yarn add @material-ui/core`
+* `yarn add react-markdown`
 * `cd ~ && git clone https://github.com/daltonhahn/d-and-dbs.git`
 * `cd d-and-dbs/webapp && rm package-lock.json`
 * `npm install`
