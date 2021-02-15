@@ -19,9 +19,9 @@
 * `rm get-pip.py`
 * `pip install flask python-dotenv`
 * `npm install -g yarn`
+* `npm install -g @material-ui/core`
 * `cd ~ && git clone https://github.com/daltonhahn/d-and-dbs.git`
 * `cd d-and-dbs/webapp && rm package-lock.json`
-* `yarn add @material-ui/core`??????
 * `npm install`
 
 
