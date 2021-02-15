@@ -8,3 +8,4 @@ Welcome to the d-and-dbs wiki!
   * `cd ~/d-and-dbs/webapp && ./run.sh`
 * Display is now available on main host at `localhost:5000`
 * Exit docker container to kill container and stop webapp
+* **IF MAKING CHANGES TO API, NEED TO RESTART EVERYTHING** 
