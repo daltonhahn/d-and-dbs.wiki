@@ -21,6 +21,7 @@
 * `npm install -g yarn`
 * `yarn add @material-ui/core`
 * `yarn add react-markdown`
+* `yarn add remark-gfm`
 * `cd ~ && git clone https://github.com/daltonhahn/d-and-dbs.git`
 * `cd d-and-dbs/webapp && rm package-lock.json`
 * `npm install`
