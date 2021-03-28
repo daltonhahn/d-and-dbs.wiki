@@ -17,7 +17,7 @@
 * `wget https://bootstrap.pypa.io/get-pip.py`
 * `python3 get-pip.py`
 * `rm get-pip.py`
-* `pip install flask python-dotenv`
+* `pip install flask python-dotenv requests`
 * `npm install -g yarn`
 * `yarn add @material-ui/core`
 * `yarn add react-markdown`
