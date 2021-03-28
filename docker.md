@@ -11,7 +11,7 @@
 ### Install
 * `docker run --name danddbs -it ubuntu:latest`
 * `apt-get update`
-* `apt-get install vim python3 wget curl python3-distutils python3-apt git -y`
+* `apt-get install vim python3 wget curl python3-distutils python3-apt git mysql-server -y`
 * `curl -fsSL https://deb.nodesource.com/setup_15.x | bash -`
 * `apt-get install nodejs -y`
 * `wget https://bootstrap.pypa.io/get-pip.py`
@@ -25,5 +25,13 @@
 * `cd ~ && git clone https://github.com/daltonhahn/d-and-dbs.git`
 * `cd d-and-dbs/webapp && rm package-lock.json`
 * `npm install`
+* `mysql -u root`
+  * `CREATE DATABASE danddbs;`
+  * `USE DATABASE danddbs;`
+* Run setup script
+* Populate tables with scraped info from CSV files
+
+* Create clean script to dump all tables and go back to original MySQL install
+
 
 
